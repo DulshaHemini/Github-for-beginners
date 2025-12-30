@@ -16,12 +16,12 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 
 <!-- Add your introduction below this line -->
 
-### [Your Name Here]
-- **GitHub Username:** @yourusername
-- **Location:** 
-- **Background:** 
-- **Learning Goals:** 
-- **Fun Fact:** 
-- **Date Added:** 
+### Dulsha Hemini
+- **GitHub Username:** @DulshaHemini
+- **Location:** Matara
+- **Background:** University Student
+- **Learning Goals:**  Learning Github
+- **Fun Fact:** I can cover a semester before the Exam day !
+- **Date Added:** December 31 , 2025
 
 
